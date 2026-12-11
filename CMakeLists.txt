@@ -9,6 +9,7 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 file(GLOB SOURCES
   "tasks/*.cpp"
   "ilib/*.cpp"
+  "run/*.cpp"
 )
 
 add_executable(lab3 main.cpp ${SOURCES})

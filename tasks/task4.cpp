@@ -1,6 +1,7 @@
-#include "classes.hpp"
-
 #include <iostream>
+
+
+#include "line.hpp"
 
 Line::Line(int x1, int y1, int x2, int y2):
 DotFirst(*(new Dot(x1, y2))),

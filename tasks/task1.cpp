@@ -1,8 +1,10 @@
-#include "../ilib/mod.hpp"
-#include "classes.hpp"
 #include <string>
 #include <iostream>
 #include <vector>
+
+
+#include "../ilib/mod.hpp"
+#include "dot.hpp"
 
 void Dot::Print() {
     std::cout << "{" << this->X << ";" << this->Y << "}";

@@ -1,5 +1,9 @@
-#include "commands.cpp"
+#pragma once
+
 #include <vector>
+
+
+#include "commands.hpp"
 
 class RunCommands {
     private:

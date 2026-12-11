@@ -1,3 +1,7 @@
+#include <functional>
+#include <string>
+
+
 #include "commands.hpp"
 
 Command::Command(std::function<void()> task_function, std::string description, double TaskNumber) {

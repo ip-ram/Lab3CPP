@@ -1,6 +1,8 @@
-#include "classes.hpp"
-
 #include <iostream>
+
+
+#include "gun.hpp"
+
 Gun::Gun():
 bullet(5)
 {}

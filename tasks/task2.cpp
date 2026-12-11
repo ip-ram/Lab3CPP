@@ -1,7 +1,8 @@
-#include "classes.hpp"
-
 #include <string>
 #include <iostream>
+
+
+#include "line.hpp"
 
 Line::Line(Dot& dot_first, Dot& dot_second) :
 DotFirst(dot_first),

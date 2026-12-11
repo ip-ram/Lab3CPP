@@ -1,6 +1,7 @@
-#include "classes.hpp"
-
 #include <iostream>
+
+
+#include "student.hpp"
 
 Student::Student(std::string first_name)
 : FirstName(first_name)
