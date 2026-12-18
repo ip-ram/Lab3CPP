@@ -2,7 +2,8 @@
 
 struct Dot {
     private:
-       int X, Y;
+       int _x;
+       int _y;
     public:
         Dot(int x, int y) ;
         void MoveDot(int x, int y);

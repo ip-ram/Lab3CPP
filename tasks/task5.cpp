@@ -4,17 +4,17 @@
 #include "gun.hpp"
 
 Gun::Gun():
-bullet(5)
+_bullet(5)
 {}
 
 Gun::Gun(int bullet_count):
-bullet(bullet_count)
+_bullet(bullet_count)
 {}
 
 void Gun::TryShoot() {
-    if (bullet > 0) {
+    if (_bullet > 0) {
         std::cout << "Bang!";
-        bullet--;
+        _bullet--;
     } else {
         std::cout << "Clack!";
     };

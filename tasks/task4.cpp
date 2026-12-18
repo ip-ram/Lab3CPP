@@ -4,8 +4,8 @@
 #include "line.hpp"
 
 Line::Line(int x1, int y1, int x2, int y2):
-DotFirst(*(new Dot(x1, y2))),
-DotSecond(*(new Dot(x2, y2)))
+_dot_first(*(new Dot(x1, y1))),
+_dot_second(*(new Dot(x2, y2)))
 {}
 
 void Task4_1() {

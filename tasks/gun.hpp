@@ -2,7 +2,7 @@
 
 struct Gun{
     private:
-        int bullet;
+        int _bullet;
     public:
         Gun();
         Gun(int bullet_count);

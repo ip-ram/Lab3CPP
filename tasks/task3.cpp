@@ -4,20 +4,20 @@
 #include "student.hpp"
 
 Student::Student(std::string first_name)
-: FirstName(first_name)
+: _first_name(first_name)
 {}
 
 Student::Student(std::string first_name, std::vector<int> grade):
-FirstName(first_name),
-Grade(grade)
+_first_name(first_name),
+_grade(grade)
 {}
 
 void Student::PrintGrade() {
-    std::cout << this-> FirstName << ": [";
-    for (int i = 0; i < this->Grade.size(); i++) {
-        std::cout << this->Grade[i];
+    std::cout << this->_first_name << ": [";
+    for (int i = 0; i < this->_grade.size(); i++) {
+        std::cout << this->_grade[i];
 
-        if (i < this->Grade.size() - 1) {
+        if (i < this->_grade.size() - 1) {
             std::cout << ", ";
         }
     }
@@ -26,16 +26,20 @@ void Student::PrintGrade() {
 
 void Student::AddGrades(std::vector<int> grades) {
     for (auto i = grades.begin(); i != grades.end(); i++) {
-        this->Grade.push_back(*i);
+        this->_grade.push_back(*i);
     }
 }
 
+void Student::AddGrade(int grade) {
+    this->_grade.push_back(grade);
+}
+
 std::vector<int> Student::GetGrade() {
-    return this->Grade;
+    return this->_grade;
 }
 
 void Student::SetGrade(int index, int grade) {
-    this->Grade[index] = grade;
+    this->_grade[index] = grade;
 }
 
 void Task3_1() {

@@ -7,14 +7,17 @@
 #include "dot.hpp"
 
 void Dot::Print() {
-    std::cout << "{" << this->X << ";" << this->Y << "}";
+    std::cout << "{" << this->_x << ";" << this->_y << "}";
 }
 
-
-
 Dot::Dot(int x, int y) {
-    this->X =x;
-    this->Y = y;
+    this->_x =x;
+    this->_y = y;
+}
+
+void Dot::MoveDot(int x, int y) {
+    this->_x = x;
+    this->_y = y;
 }
 
 void Task1_1() {
@@ -34,4 +37,5 @@ void Task1_1() {
         i->Print();
         std::cout << std::endl;
     }
+
 }

@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.10)
 
-project(lab3)
+project(build)
 
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -12,4 +12,4 @@ file(GLOB SOURCES
   "run/*.cpp"
 )
 
-add_executable(lab3 main.cpp ${SOURCES})
+add_executable(build main.cpp ${SOURCES})

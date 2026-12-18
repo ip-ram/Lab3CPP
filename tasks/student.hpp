@@ -5,8 +5,8 @@
 
 struct Student {
     private:
-        std::string FirstName;
-        std::vector<int> Grade;
+        std::string _first_name;
+        std::vector<int> _grade;
     public:
         Student(std::string first_name);
         Student(std::string first_name, std::vector<int> grade);

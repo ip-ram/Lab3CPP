@@ -5,15 +5,15 @@
 #include "line.hpp"
 
 Line::Line(Dot& dot_first, Dot& dot_second) :
-DotFirst(dot_first),
-DotSecond(dot_second)
+_dot_first(dot_first),
+_dot_second(dot_second)
 {}
 
 void Line::Print() {
     std::cout << "Line from ";
-    DotFirst.Print();
+    _dot_first.Print();
     std::cout << " to ";
-    DotSecond.Print();
+    _dot_second.Print();
 }
 
 void Line::MoveDots(int x1, int y1, int x2, int y2) {
@@ -22,22 +22,22 @@ void Line::MoveDots(int x1, int y1, int x2, int y2) {
 }
 
 void Dot::SetCord(int x, int y) {
-    this->X = x;
-    this->Y = y;
+    this->_x = x;
+    this->_y = y;
 }
 
 void Dot::SetX(int x) {
-    this->X = x;
+    this->_x = x;
 }
 
 void Dot::SetY(int y) {
-    this->Y = y;
+    this->_y = y;
 }
 
 void Line::MoveDot(DotVariant dot_variant, int x, int y) {
     switch (dot_variant) {
-        case DotVariant::DotFirst: DotFirst.SetCord(x, y) ; break;
-        case DotVariant::DotSecond: DotSecond.SetCord(x, y); break;
+        case DotVariant::DotFirst: _dot_first.SetCord(x, y) ; break;
+        case DotVariant::DotSecond: _dot_second.SetCord(x, y); break;
     }
 }
 

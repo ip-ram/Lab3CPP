@@ -1,8 +1,4 @@
-#include <vector>
-
-
-#include "run/run.hpp"
-#include "tasks/classes.hpp"
+#include "include.h"
 
 // Tasks
 void run() {

@@ -10,8 +10,8 @@ enum struct DotVariant {
 
 struct Line {
     private:
-        Dot& DotFirst;
-        Dot& DotSecond;
+        Dot& _dot_first;
+        Dot& _dot_second;
     public:
         Line(Dot& dot_first, Dot& dot_second);
         Line(int x1, int y1, int x2, int y2);
