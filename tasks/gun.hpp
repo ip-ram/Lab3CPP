@@ -1,11 +1,11 @@
 #pragma once
 
-struct Gun{
-    private:
-        int _bullet;
-    public:
-        Gun();
-        Gun(int bullet_count);
-        void TryShoot();
+class Gun {
+  public:
+    Gun();
+    Gun(int bullet_count);
+    void TryShoot();
 
+  private:
+    int _bullet;
 };

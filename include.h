@@ -7,8 +7,9 @@
 #include "tasks/line.hpp"
 #include "tasks/student.hpp"
 
-#include "tasks/task1.cpp"
-#include "tasks/task2.cpp"
-#include "tasks/task3.cpp"
-#include "tasks/task4.cpp"
-#include "tasks/task5.cpp"
+void Task1_1();
+void Task2_1();
+void Task3_1();
+void Task4_1();
+void Task4_2();
+void Task5_1();
